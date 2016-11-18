@@ -1,6 +1,7 @@
-This install script can be used to download the latest toolchain release and set up the enviornment variables. It will append the environment variables to .bashrc if no other CEdev folder is found in your home directory. If CEdev is found, it will just update the toolchain. :smile: 
+This install script can be used to download the latest toolchain release and set up the environment variables.  
+It will append the environment variables to .bashrc if no other CEdev folder is found in your home directory. If CEdev is found, it will just update the toolchain. :smile: 
 
-```
+```bash
 cd ~/
 if [ ! -d "CEdev" ]; then
 	echo "$(tput setaf 2)Checking for CEdev Directory... Didn't find it."
