@@ -1,3 +1,5 @@
+**The script is currently not compatible with some systems, I am working on that and I will update soon.**
+
 This install script can be used to download the latest toolchain release and set up the environment variables.  
 It will append the environment variables to .bashrc if no other CEdev folder is found in your home directory. If CEdev is found, it will just update the toolchain. :smile: 
 
