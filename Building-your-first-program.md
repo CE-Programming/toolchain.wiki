@@ -6,7 +6,7 @@ Open a command window ([instructions](http://www.digitalcitizen.life/7-ways-laun
 
 If you are on Windows, simply type 'make' (without the quotes), and press enter.
 
-If you are on linux or macOS, type 'wine *path-to-CEdev\bin\*make.exe', and press enter.
+If you are on linux or macOS, type 'wine make.exe', and press enter.
 
 If your toolchain is correctly configured, you should see something similar to the image below, and a the demo (named DEMO0.8xp) will have bin placed in the `demo0\bin` folder, which can then be sent to an emulator such as [CEmu](https://github.com/CE-Programming/CEmu), or a real calculator using [TI Connect CE](https://education.ti.com/en/us/products/computer_software/connectivity-software/ti-connect-ce-software/tabs/overview)
 
