@@ -6,7 +6,7 @@ In your project directory, open the file named `makefile`. Inside you will find 
 
     #----------------------------
     ICONPNG := iconc.png
-    DESCRIPTION ?= "xxx"
+    DESCRIPTION ?= ""
     #----------------------------
 
 You can simply change the DESCRIPTION  string to change the description for your program (Please keep it under 25 characters)
