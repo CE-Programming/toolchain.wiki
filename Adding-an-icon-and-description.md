@@ -11,6 +11,6 @@ In your project directory, open the file named `makefile`. Inside you will find 
 
 You can simply change the DESCRIPTION  string to change the description for your program (Please keep it under 25 characters)
 
-To add an icon, place a 16x16 png file in the same directory as the makefile with the name of whatever the ICONPNG is defined as, in this case `iconc.png`.
+To add an icon, place a 16x16 png formatted image in the same directory as the makefile with the name of whatever the ICONPNG is defined as, in this case `iconc.png`.
 
 Save and exit the makefile and rebuild, and the icon and description will be automatically added to your program.
