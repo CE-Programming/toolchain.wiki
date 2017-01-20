@@ -1,5 +1,5 @@
-If you have looked through the [graphx.h](https://github.com/CE-Programming/toolchain/blob/master/CEdev/include/lib/ce/graphx.h) header file, you may have noticed a lot of routines have a secondary routine suffixed with **_NoClip**, i.e. `gfx_Sprite` vs. `gfx_Sprite_NoClip`. What is the difference?
+If you have looked through the [graphx.h](https://github.com/CE-Programming/toolchain/blob/master/CEdev/include/lib/ce/graphx.h) header file, you may have noticed a lot of routines have a **_NoClip** variant, e.g. `gfx_Sprite` and `gfx_Sprite_NoClip`. What does this mean?
 
-The **_NoClip** version of the routines should only be used if you can **ensure** the routine will stay within the window. (Note that the virtual window bounds can be controlled with `gfx_SetClipRegion`; by default it is the LCD boundaries).
+As the name suggests, the **_NoClip** variant of a routine performs no clipping. Clipping is the process of checking if parts (or all) of an object to be drawn are outside the window bounds and skipping drawing these out of bounds parts. This checking process takes time. If you can be sure that an object to be drawn is fully within the bounds of the screen, the clipping process can be safely skipped by using the **_NoClip** variant of the routine.
 
-**_NoClip** routines generally have much better performance and are able to perform the operation quicker than their counterpart; and should try to be used in place of the clipped routines wherever possible.
+Do not use the **_NoClip** variant of a routine if you can not be sure that the object to be drawn if fully within the bounds of the screen. Doing so may result in corrupted graphics or memory.
