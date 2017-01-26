@@ -37,4 +37,23 @@ Here is the main keypad ISR routine:
 
 The first thing done is to assign **key** the values of the group 6 keys. Next, we mask the **key** variable to check for either a **[enter]** or **[clear]** keys, and set the global variable **exit_loop** to true so we can exit the infinite loop in the background task. Finally, we acknowledge the different signals that were triggered as the comments describe above.
 
+### Interrupts and arrow keys
 
+For most programs, use of the arrow keys is quite important. The following template for use with the arrow keys can be quite handy, because the ISR is only called on a key press, or a key release which allows you to modify the globals directly.
+
+    /* Called when user presses or releases a key */
+    bool pressed_up, pressed_down, pressed_left, pressed_right;
+    void interrupt isr_keypad(void) {
+        /* Read keypad data */
+        kb_key_t g7_key = kb_Data[kb_group_7];
+
+        /* Mask out the keys to booleans */
+        pressed_up      = (g7_key & kb_Up); 
+        pressed_down    = (g7_key & kb_Down);
+        pressed_left    = (g7_key & kb_Left);
+        pressed_right   = (g7_key & kb_Right);
+
+        /* Acknowledge the signal */
+        int_Acknowledge = INT_KEYBOARD;
+        kb_IntAcknowledge = KB_DATA_CHANGED;
+    }
