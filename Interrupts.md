@@ -34,6 +34,7 @@ Let's break down some of the core routines that are displayed in the code
 
 Let's take a look at the actual ISR itself.
 
+```c
     /* Interrupt routine to run when the [ON] key is pressed */
     void interrupt isr_on(void) {
         /* Exit the "infinite" loop */
@@ -42,6 +43,7 @@ Let's take a look at the actual ISR itself.
         /* Must acknowledge that the interrupt occurred to clear the flag */
         int_Acknowledge = INT_ON;
     }
+```
 
 As you can see from the above comments, it is necessary to tell the interrupt controller that the [ON] interrupt has been handled. Otherwise, the **isr_on** function will be continuously called, and background tasks will never be able to be executed.
 
