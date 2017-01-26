@@ -49,6 +49,6 @@ As you can see from the above comments, it is necessary to tell the interrupt co
 
 There are many different sources available for interrupts, this will hopefully provide a brief overview to get you started. Feel free to take a look at the core examples after demo_6, which included interrupt sources from the timers, real time clock, and others.
 
-#### Warnings when using interrupts
+### Warnings when using interrupts
 
 **ISRs should be kept as short and fast as possible.** Keep in mind that interrupts also introduce the concept of *shared resources*. Say for example your background task is drawing text to the LCD. However, what happens when an interrupt occurs right in the middle of your LCD drawing routine, and it also uses the same text routine? Depending on the structure of the routine, this might cause some issues. The preferred way to solve this is to use a global flag and handle the text drawing outside of the ISR if possible.
