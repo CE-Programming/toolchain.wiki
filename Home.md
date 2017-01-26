@@ -1,4 +1,4 @@
-Welcome to the documentation for the CE C Development SDK. Here you will find useful resources for programming in C on your TICE device.
+Welcome to the documentation for the CE C Toolchain! Here you will find useful resources for programming your device.
 
 ## Useful links:
 
