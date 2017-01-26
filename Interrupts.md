@@ -24,7 +24,7 @@ Let's break down some of the core routines that are displayed in the code
 
 `int_EnableConfig = INT_ON` We must tell the controller which handles all of the different interrupts that we would like the **[ON]** key signal to interrupt the processor.
 
-`int_Enable()` After this statement, interrupt can now trigger whenever the user presses the **[ON]** key. 
+`int_Enable()` After this statement, interrupts can now trigger whenever the user presses the **[ON]** key. 
 
 `while( !exit_loop )` Normally exit_loop is false, so this statement should execute infinitely.
 
