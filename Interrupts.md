@@ -4,7 +4,9 @@ In the most basic sense, interrupts are triggered when an event or peripheral se
 
 Interrupt service routines are written exactly like normal functions in C, except for the `interrupt` keyword following the return type for a function. For example, a function prototype for an ISR might look like this:
 
+```c
     void interrupt isr(void);
+```
 
 Note that interrupt service routines can neither take arguments or return a value. This means that they must use some form of global variable to pass information back to the background task(s).
 
