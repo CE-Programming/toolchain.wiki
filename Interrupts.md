@@ -22,7 +22,7 @@ Let's break down some of the core routines that are displayed in the code
 
 `int_SetVector(ON_IVECT, isr_on)` Vectors are simply entries for different types of signals. In this case we use the ON_IVECT define, which is the signal triggered whenever the **[ON]** key is pressed on the keypad. We then set it to call the function **isr_on**.
 
-`int_EnableConfig = INT_ON` We must tell the controller which handles all of the different interrupts that we would like the [ON] key signal to interrupt the processor.
+`int_EnableConfig = INT_ON` We must tell the controller which handles all of the different interrupts that we would like the **[ON]** key signal to interrupt the processor.
 
 `int_Enable()` After this statement, interrupt can now trigger whenever the user presses the **[ON]** key. 
 
