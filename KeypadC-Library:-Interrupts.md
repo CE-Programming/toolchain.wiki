@@ -1,1 +1,40 @@
-Under construction
+This article assumes you have read the introduction to interrupts [here](https://github.com/CE-Programming/toolchain/wiki/Interrupts).
+
+## Using interrupts with the KeypadC Library
+
+The keypad has multiple different ways in which it scans, or reads, the different states of the keypad. By far the most useful for interrupts is known as Mode 3, which continuously scans and updates the keypad registers.
+
+Let's take a look at [demo_2](https://github.com/CE-Programming/toolchain/blob/master/CEdev/examples/library_examples/keypad/demo_2/src/main.c) of the KeypadC library.
+
+We begin by noting that the setup for enabling and configuring interrupts is pretty much identical, except for the parts where we set the **KEYBOARD_IVECT** and also use the **INT_KEYBOARD** define so that way the interrupt controller will allow the **isr_keyboard** function to execute.
+
+The following describes some crucial sections of the code.
+
+    kb_SetMode(MODE_3_CONTINUOUS);
+
+The above function specifies the available keypad Mode 3, which continuously scans as discussed above.
+
+    kb_EnableInt = KB_DATA_CHANGED;
+
+This line is important, as it tells the keypad controller to trigger an interrupt signal if the keypad incurs a data change, which can be either a key press, or a key release.
+
+Here is the main keypad ISR routine:
+
+    void interrupt isr_keyboard(void) {
+        /* Read the keypad data */
+        kb_key_t key = kb_Data[kb_group_6];
+        
+        /* If [enter] or [clear] are pressed, set the flag */
+        if(key & (kb_Enter | kb_Clear)) {
+            exit_loop = true;
+        }
+        
+        /* Must acknowledge that the interrupt occured to clear the flag */
+        int_Acknowledge = INT_KEYBOARD;
+        /* Acknowledge in the keypad controller (Not technically required because interrupt controller handles signal) */
+        kb_IntAcknowledge = KB_DATA_CHANGED;
+    }
+
+The first thing done is to assign **key** the values of the group 6 keys. Next, we mask the **key** variable to check for either a **[enter]** or **[clear]** keys, and set the global variable **exit_loop** to true so we can exit the infinite loop in the background task. Finally, we acknowledge the different signals that were triggered as the comments describe above.
+
+
