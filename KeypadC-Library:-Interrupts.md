@@ -2,11 +2,11 @@ This article assumes you have read the introduction to interrupts [here](https:/
 
 ## Using interrupts with the KeypadC Library
 
-The keypad has multiple different ways in which it scans, or reads, the different states of the keypad. By far the most useful for interrupts is known as Mode 3, which continuously scans and updates the keypad registers.
+The keypad has multiple ways in which it scans, or reads, the state of the keypad. By far the most useful for interrupts is known as Mode 3, which continuously scans and updates the keypad data registers.
 
 Let's take a look at [demo_2](https://github.com/CE-Programming/toolchain/blob/master/CEdev/examples/library_examples/keypad/demo_2/src/main.c) of the KeypadC library.
 
-We begin by noting that the setup for enabling and configuring interrupts is pretty much identical, except for the parts where we set the **KEYBOARD_IVECT** and also use the **INT_KEYBOARD** define so that way the interrupt controller will allow the **isr_keyboard** function to execute.
+We note that the setup for enabling and configuring interrupts is pretty much identical, except for the parts where we set **KEYBOARD_IVECT** and use the **INT_KEYBOARD** define so the interrupt controller allows the **isr_keyboard** function to execute.
 
 The following describes some crucial sections of the code.
 
