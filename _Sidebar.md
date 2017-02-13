@@ -2,9 +2,9 @@
 * Toolchain Configuration
  * [Environment Variables](https://github.com/CE-Programming/toolchain/wiki/Setting-up-environment-variables)
  * [Linux Install Script](https://github.com/CE-Programming/toolchain/wiki/Automated-Linux-Install-Script)
+* Toolchain Documentation
  * [Add icon/description](https://github.com/CE-Programming/toolchain/wiki/Adding-an-icon-and-description)
  * [Compression](https://github.com/CE-Programming/toolchain/wiki/Compressing-programs)
-* Toolchain Documentation
  * [Interrupts](https://github.com/CE-Programming/toolchain/wiki/Interrupts)
 * GraphX Library
  * [Clipped v. Unclipped](https://github.com/CE-Programming/toolchain/wiki/GraphX-Library:-Difference-between-clipped-and-unclipped-routines)
