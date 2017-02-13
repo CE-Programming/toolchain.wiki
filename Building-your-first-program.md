@@ -1,5 +1,3 @@
-# Building
-
 This toolchain uses 'make' to build your programs. We are going to build the first demo program, a classic 'Hello World!'
 
 Open a command window ([instructions](http://www.digitalcitizen.life/7-ways-launch-command-prompt-windows-7-windows-8)), and navigate to the `CEdev\examples\demo_0` folder.
