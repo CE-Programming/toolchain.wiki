@@ -1,14 +1,16 @@
 Buffering is a fancy method in order to prevent graphics from being displayed as they are being drawn. It is used primarily to eliminate visible draws which can make an application look amateurish, sluggish, or appear to flicker.
 
-## Method 1 (Copying/Blitting)
-
 When graphics routines are buffered, they draw offscreen (nonvisible) portion of memory, so that way the user doesn't see the partial drawing. This is accomplished in one line with the following routine; usually placed directly after calling `gfx_Begin()`:
 
 ```c
     gfx_SetDrawBuffer();
 ```
 
-Once you have drawn all of your graphics for the entire screen, there are multiple ways to display it to the user. The first method is to copy (commonly refereed to as 'blitting') whatever is in the buffer to the visible screen. The simplest way is to call:
+The next part is deciding how the drawn graphics should be displayed to the user.
+
+## Method 1 (Copying/Blitting)
+
+The first method is to copy (commonly refereed to as 'blitting') whatever is in the buffer to the visible screen. The simplest way is to call:
 
 ```c
     gfx_BlitBuffer();
