@@ -1,6 +1,6 @@
 Your C programs can be built with an icon and description which will be displayed in compatible shells such as [Cesium](https://github.com/MateoConLechuga/Cesium/releases/latest) and [DoorsCE](http://dcs.cemetech.net/index.php/Main_Page). Here's how it works:
 
-# Editing the makefile
+## Editing the makefile
 
 In your project directory, open the file named `makefile`. Inside you will find these lines:
 
