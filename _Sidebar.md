@@ -10,6 +10,7 @@
 * GraphX Library
  * [Clipped v. Unclipped](https://github.com/CE-Programming/toolchain/wiki/GraphX-Library:-Difference-between-clipped-and-unclipped-routines)
  * [Creating Sprites](https://github.com/CE-Programming/toolchain/wiki/GraphX-Library:-Creating-sprites)
+ * [Compressing Sprites](https://github.com/CE-Programming/toolchain/wiki/Sprite-Compression)
  * [Creating Tilemaps](https://github.com/CE-Programming/toolchain/wiki/GraphX-Library:-Creating-Tilemaps)
  * [Buffering Graphics](https://github.com/CE-Programming/toolchain/wiki/GraphX-Library:-Buffering)
  * [Partial Redraw](https://github.com/CE-Programming/toolchain/wiki/GraphX-Library:-Partial-Redraw)
