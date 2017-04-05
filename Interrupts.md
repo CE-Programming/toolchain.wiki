@@ -12,7 +12,7 @@ Note that interrupt service routines can neither take arguments or return a valu
 
 ### Example
 
-We begin by taking a look at the code for [demo_6](https://github.com/CE-Programming/toolchain/blob/master/CEdev/examples/demo_6/src/main.c) of the toolchain.
+We begin by taking a look at the code for the [interrupt_on demo](https://github.com/CE-Programming/toolchain/tree/master/examples/interrupt_on) of the toolchain.
 
 Notice the `#include <intce.h>` line, which includes the functions and definitions for using interrupts on the CE calculator.
 
