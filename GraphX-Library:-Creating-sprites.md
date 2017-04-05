@@ -4,9 +4,9 @@ The GraphX library provides many useful ways for working with graphics, and one 
 
 We are going to begin by taking a look at an example program to familiarize ourselves with how to run and configure ConvPNG.
 
-First, within the toolchain navigate to `examples\library_examples\graphics\demo_1`. This particular demo demonstrates how to place simple sprites on the screen, and also demonstrates rotated and scaled sprites as well, as you can observe from the [main.c](https://github.com/CE-Programming/toolchain/blob/master/CEdev/examples/library_examples/graphics/demo_1/src/main.c) source file.
+First, open the [gfx_sprite demo](https://github.com/CE-Programming/toolchain/tree/master/examples/gfx_sprite) within your toolchain.
 
-Now we are going to navigate to the `gfx` directory within the `src` directory of demo_1. There are only two files we care about; **ubuntu.png**, and **convpng.ini**. **ubuntu.png** is the sprite we wish to convert; note that with the GraphX library, sprites can only be 255x255 pixels maximum; although with memory limits it is recommended you stay well below this level.
+Now, we navigate to the `gfx` directory within the `src` directory. There are only two files we care about; **ubuntu.png**, and **convpng.ini**. **ubuntu.png** is the sprite we wish to convert; note that with the GraphX library, sprites can only be 255x255 pixels maximum; although with memory limits it is recommended you stay well below this level.
 
 Next, open **convpng.ini**. You will find the following lines:
 
@@ -23,11 +23,11 @@ Next, open **convpng.ini**. You will find the following lines:
 
 ### Converting
 
-Assuming you are able to already build C CE programs, you can simply open a command window in the `gfx` directory, type 'convpng' (without the quotes), and press enter. You will be greeted by a screen like this one:
+Assuming you are able to already build C CE programs, you can simply open a command window in the `gfx` directory, type `convpng`, and press enter. You will be greeted by a screen like this one:
 
 ![Command line output of ConvPNG](http://i.imgur.com/XOUBwBa.png)
 
-You can now `make` the demo_1 project as you would any of the other examples, that is all that is required of ConvPNG. If you would like to know more, feel free to keep reading.
+You can now `make` the project as you would any of the other examples, that is all that is required of ConvPNG. If you would like to know more, feel free to keep reading.
 
 ### Explanation of output
 
