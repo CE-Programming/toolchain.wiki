@@ -1,6 +1,6 @@
 * [Welcome](https://github.com/CE-Programming/toolchain/wiki)
 * Toolchain Configuration
- * [Environment Variables](https://github.com/CE-Programming/toolchain/wiki/Setting-up-environment-variables)
+ * [Installing on Linux or macOS](https://github.com/CE-Programming/toolchain/wiki/Installing-on-Linux-or-macOS)
  * [Linux Install Script](https://github.com/CE-Programming/toolchain/wiki/Automated-Linux-Install-Script)
 * Toolchain Documentation
  * [Add icon/description](https://github.com/CE-Programming/toolchain/wiki/Adding-an-icon-and-description)
