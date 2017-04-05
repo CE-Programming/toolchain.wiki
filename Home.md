@@ -7,3 +7,5 @@ Use the sidebar navigation to locate a particular page, or use the above searchb
 [Building your first program](https://github.com/CE-Programming/toolchain/wiki/Building-your-first-program)
 
 [Installing on Linux or macOS](https://github.com/CE-Programming/toolchain/wiki/Installing-on-Linux-or-macOS)
+
+[Header file documentation](http://ce-programming.github.io/toolchain/files.html)
