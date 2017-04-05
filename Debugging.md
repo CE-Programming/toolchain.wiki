@@ -24,6 +24,6 @@ The toolchain also generates a `.map` file inside of the `\bin` folder in the sa
 
 ## Other examples
 
-Feel free to check out toolchain [demo 5](https://github.com/CE-Programming/toolchain/blob/master/CEdev/examples/demo_5/src/main.c) in order to explore more useful debugging features that can help narrow down bugs quickly and easily in your programs.
+Feel free to check out toolchain [debugging demo](https://github.com/CE-Programming/toolchain/tree/master/examples/debugging) in order to explore more useful debugging features that can help narrow down bugs quickly and easily in your programs.
 
 In addition, the [debug.h](https://github.com/CE-Programming/toolchain/blob/master/CEdev/include/lib/ce/debug.h) header file includes many more useful functions for your benefit.
