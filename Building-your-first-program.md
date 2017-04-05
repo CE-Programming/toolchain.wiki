@@ -1,4 +1,4 @@
-Assuming everything is installed correctly, this tutorial will show you how to build your first program.
+Assuming everything has installed correctly, this tutorial will show you how to build your first program.
 
 From the toolchain folder, open the `examples` folder, and then find and open the folder `hello_world`
 
