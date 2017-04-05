@@ -1,10 +1,10 @@
 This toolchain uses 'make' to build your programs. We are going to build the first demo program, a classic 'Hello World!'
 
-Open a command window ([instructions](http://www.digitalcitizen.life/7-ways-launch-command-prompt-windows-7-windows-8)), and navigate to the `CEdev\examples\demo_0` folder.
+From the toolchain folder, open the `examples` folder, and then find and open the folder `hello_world`
 
-If you are on Windows, simply type 'make' (without the quotes), and press enter.
+If you haven't already, open a command window. (If you are using windows and don't know how to do this, press shift in an empty part of the file explorer and right click. You will then see an option to `Open command window here` in the context menu)
 
-If you are on linux or macOS, type 'wine make.exe', and press enter.
+Type `make` and press enter.
 
 If your toolchain is correctly configured, you should see something similar to the image below, and the demo program (named DEMO0.8xp) will have bin placed in the `demo0\bin` folder, which can then be sent to an emulator such as [CEmu](https://github.com/CE-Programming/CEmu), or a real calculator using [TI Connect CE](https://education.ti.com/en/us/products/computer_software/connectivity-software/ti-connect-ce-software/tabs/overview)
 
