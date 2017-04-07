@@ -14,23 +14,7 @@ This tells ConvPNG that each tile is 16 pixels wide, 16 pixels high, and the `tr
 Simply run ConvPNG within the gfx directory to create the proper headers for the tilemap.
 
 ## The Initialization
-The next step is to initialize the tilemap structure. Using structures makes it really easy to swap elements and change tiles and maps on the fly. This is done in [this](https://github.com/CE-Programming/toolchain/blob/master/CEdev/examples/library_examples/graphics/demo_6/src/main.c#L40) section of code in demo 6:
-
-```c
-    /* Initialize the tilemap structure */
-    tilemap.map = tilemap_map;
-    tilemap.tiles = tileset_tiles;
-    tilemap.type_width = gfx_tile_16_pixel;
-    tilemap.type_height = gfx_tile_16_pixel;
-    tilemap.tile_height = TILE_HEIGHT;
-    tilemap.tile_width = TILE_WIDTH;
-    tilemap.draw_height = TILEMAP_DRAW_HEIGHT;
-    tilemap.draw_width = TILEMAP_DRAW_WIDTH;
-    tilemap.height = TILEMAP_HEIGHT;
-    tilemap.width = TILEMAP_WIDTH;
-    tilemap.y_loc = Y_OFFSET;
-    tilemap.x_loc = X_OFFSET;
-```
+The next step is to initialize the tilemap structure. Using structures makes it really easy to swap elements and change tiles and maps on the fly. This is done in [this](https://github.com/CE-Programming/toolchain/blob/master/examples/gfx_tilemap/src/main.c#L41) section of code in the demo:
 
 `tilemap.map`         Points to the actual data for the tilemap; 255 is the maximum tile index.
 
