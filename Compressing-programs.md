@@ -2,7 +2,7 @@ Because programs can tend to be quite large from a variety of factors such as im
 
 #### Configuration
 
-Open the projects makefile and change the line:
+Open the project's makefile and change the line:
 
     COMPRESSED ?= NO
 
