@@ -9,7 +9,7 @@
    * [Debugging](https://github.com/CE-Programming/toolchain/wiki/Debugging)
    * [Interrupts](https://github.com/CE-Programming/toolchain/wiki/Interrupts)
    * [Memory Layout](https://github.com/CE-Programming/toolchain/wiki/Memory-layout)
-* **GraphX Library**
+* **Graphics Library**
    * [Clipped v. Unclipped](https://github.com/CE-Programming/toolchain/wiki/GraphX-Library:-Difference-between-clipped-and-unclipped-routines)
    * [Creating Sprites](https://github.com/CE-Programming/toolchain/wiki/GraphX-Library:-Creating-sprites)
    * [Compressing Sprites](https://github.com/CE-Programming/toolchain/wiki/Sprite-Compression)
