@@ -22,13 +22,13 @@ The second method is to swap the pointer in memory to the buffer, described belo
 
 ## Method 2 (Buffer Swapping)
 
-This method takes a little bit more work to understand. When you swap the buffer with the screen, whatever is currently on the screen will become the graphics buffer, and whatever is in the graphics buffer will be displayed on the screen. This requires a little bit more work to handle. The code to swap the visible screen with nonvisibile buffer is:
+This method takes a little bit more work to understand. When you swap the buffer with the screen, whatever is currently on the screen will become the graphics buffer, and whatever is in the graphics buffer will be displayed on the screen. The code to swap the visible screen with nonvisibile buffer is:
 
 ```c
     gfx_SwapDraw();
 ```
 
-What actually happens is shown below, 'graphics' is simply where the graphics routines will print to.
+What actually happens is shown below; 'graphics' is simply where the graphics routines will print to.
 
 ![Swap image explanation](http://i.imgur.com/qJeFqVS.png)
 
