@@ -1,14 +1,14 @@
-Partial redraw applies when you are moving a transparent sprite around a solid background. This can be somewhat problematic, as you may not want to redraw the whole background each time. Partial redraw simply saves a copy of what is behind the transparent sprite, and draws it when the sprite moves again.
+Partial redraw applies when you are moving a transparent sprite against a static background. This can be problematic, as you may not want to redraw the whole background each time. Partial redraw simply saves a copy of what is behind the transparent sprite, and draws it when the sprite moves again.
 
 ## The Implementation
 
-This may require a little more thinking, so bear with it. First, we allocate room for a temporary sprite in order to store what is behind the main sprite.
+First, we allocate room for a temporary sprite in order to store what is behind the main sprite.
 
 Then we draw the background; after which we grab a small copy of it and draw our sprite in the same location.
 
-Then we wait for a movement signal; if one is caught we erase the transparent sprite and update the sprite coordinates. Once our coordinates are properly updated, we can then get the background and draw the new sprite.
+Afterwards, we wait for a movement signal; if one is caught we erase the transparent sprite and update the sprite coordinates. Once our coordinates are properly updated, we can then get the background and draw the new sprite.
 
-This summarizing can then be implemented using this somewhat pseudocode:
+This summarizing can then be implemented using this somewhat pseudo code:
 
 ```c
     int x = 0;
