@@ -13,7 +13,7 @@ This summarizing can then be implemented using this somewhat pseudo code:
 ```c
     int x = 0;
     int y = 0;
-    gfx_image_t *behind_cursor = gfx_MallocSprite(SPRITE_WIDTH, SPRITE_HEIGHT);
+    gfx_image_t *behind_sprite = gfx_MallocSprite(SPRITE_WIDTH, SPRITE_HEIGHT);
 
     // ...draw the background code  here...
 
