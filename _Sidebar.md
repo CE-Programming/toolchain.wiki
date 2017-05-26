@@ -4,6 +4,7 @@
    * [Installing on Linux or macOS](https://github.com/CE-Programming/toolchain/wiki/Installing-on-Linux-or-macOS)
    * [Linux Install Script](https://github.com/CE-Programming/toolchain/wiki/Automated-Linux-Install-Script)
 * **Toolchain Documentation**
+   * [Linking Dynamic C Libraries](https://github.com/CE-Programming/toolchain/wiki/Linking-Dynamic-C-Libraries)
    * [Add icon/description](https://github.com/CE-Programming/toolchain/wiki/Adding-an-icon-and-description)
    * [Compression](https://github.com/CE-Programming/toolchain/wiki/Compressing-programs)
    * [Debugging](https://github.com/CE-Programming/toolchain/wiki/Debugging)
