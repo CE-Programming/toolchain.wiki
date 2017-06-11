@@ -7,7 +7,7 @@ The following code sets up a simple rising edge detector to catch this.
 
 ```c
     bool key, prevkey;
-    key = kb_Data[kb_group_1] == kb_2nd;
+    key = kb_Data[1] == kb_2nd;
 
     if (key && !prevkey) {
         // ...
@@ -22,7 +22,7 @@ The following code sets up a simple falling edge detector to catch this.
 
 ```c
     bool key, prevkey;
-    key = kb_Data[kb_group_1] == kb_2nd;
+    key = kb_Data[1] == kb_2nd;
 
     if (!key && prevkey) {
         // ...
