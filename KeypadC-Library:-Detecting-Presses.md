@@ -1,4 +1,4 @@
-Handling key detection properly is a major requirement for a lot of programs. Detecting a hold can be rather straight forward, but things like a press, release, can sometimes be rather confusing at first. This page provides some example code on how to handle the different cases.
+Handling key detection properly is a major requirement for a lot of programs. Detecting a hold can be rather straightforward, but things like a press, release, can sometimes be rather confusing at first. This page provides some example code on how to handle the different cases.
 
 ### Detecting a press
 
