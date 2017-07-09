@@ -1,5 +1,5 @@
 * [Welcome](https://github.com/CE-Programming/toolchain/wiki)
-* [Header File Documentation](http://ce-programming.github.io/toolchain/files.html)
+* [Header File Documentation](http://ce-programming.github.io/toolchain/doxygen/html/files.html)
 * **Toolchain Configuration**
    * [Installing on Linux or macOS](https://github.com/CE-Programming/toolchain/wiki/Installing-on-Linux-or-macOS)
    * [Linux Install Script](https://github.com/CE-Programming/toolchain/wiki/Automated-Linux-Install-Script)
