@@ -27,4 +27,4 @@ The toolchain also generates a `.map` file inside of the `\bin` folder in the sa
 
 Feel free to check out toolchain [debugging demo](https://github.com/CE-Programming/toolchain/tree/master/examples/debugging) in order to explore more useful debugging features that can help narrow down bugs quickly and easily in your programs.
 
-In addition, the [debug.h](http://ce-programming.github.io/toolchain/doxygen/html/files.html) header file includes many more useful functions for your benefit.
+In addition, the [debug.h](http://ce-programming.github.io/toolchain/files.html) header file includes many more useful functions for your benefit.
