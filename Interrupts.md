@@ -1,3 +1,9 @@
+---
+
+**WARNING** Due to TI's release of revision I on March 2017, interrupts are **no longer supported** nor maintained in this toolchain.
+
+---
+
 In the most basic sense, interrupts are triggered when an event or peripheral sends a signal to the processor. This signal causes the processor to block execution of the current code path (generally referred to as a *background task*) and execute or preempt an interrupt service routine (ISR). An ISR is written to handle a particular signal, such as a timer or input from a keypad.
 
 ### Syntax
