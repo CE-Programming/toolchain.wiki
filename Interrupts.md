@@ -1,6 +1,6 @@
 ---
 
-**WARNING** Due to TI's release of revision I on March 2017, interrupts are **no longer supported** nor maintained in this toolchain.
+**WARNING** Due to TI's release of revision I on March 2017, interrupts are **no longer supported** nor maintained in this toolchain. This page is kept for legacy reasons.
 
 ---
 
