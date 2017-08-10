@@ -1,5 +1,11 @@
 This article assumes you have read the introduction to interrupts [here](https://github.com/CE-Programming/toolchain/wiki/Interrupts).
 
+---
+
+**WARNING** Due to TI's release of revision I on March 2017, interrupts are **no longer supported** nor maintained in this toolchain.
+
+---
+
 ## Using interrupts with the KeypadC Library
 
 The keypad has multiple ways in which it scans, or reads, the state of the keypad. By far the most useful for interrupts is known as Mode 3, which continuously scans and updates the keypad data registers.
