@@ -18,6 +18,3 @@
    * [GraphC Library](https://github.com/CE-Programming/toolchain/wiki/GraphX-Library:-What-is-GraphC%3F)
 * **Keypad Library**
    * [Detecting Presses](https://github.com/CE-Programming/toolchain/wiki/KeypadC-Library:-Detecting-presses)
-* **Deprecated**
-  * [Interrupts](https://github.com/CE-Programming/toolchain/wiki/Interrupts)
-  * [Keypad Interrupts](https://github.com/CE-Programming/toolchain/wiki/KeypadC-Library:-Interrupts)
