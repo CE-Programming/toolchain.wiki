@@ -1,6 +1,6 @@
 * [Welcome](https://github.com/CE-Programming/toolchain/wiki)
 * **Setup**
-   * [Installing on Linux or macOS](https://github.com/CE-Programming/toolchain/wiki/Installing-on-Linux-or-macOS)
+   * [Linux or macOS](https://github.com/CE-Programming/toolchain/wiki/Installing-on-Linux-or-macOS)
 * **Documentation**
    * [C Libraries Documentation](http://ce-programming.github.io/toolchain/files.html)
    * [C Libraries Linking](https://github.com/CE-Programming/toolchain/wiki/Linking-Dynamic-C-Libraries)
