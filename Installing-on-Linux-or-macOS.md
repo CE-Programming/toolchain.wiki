@@ -2,14 +2,14 @@ Installing on linux and mac takes a little bit of work, so be sure to follow alo
 
 Be sure that you have [wine](https://www.winehq.org) properly installed before continuing. Google is your friend to help you get it up and running.
 
-Assuming you have downloaded the proper archive from the [releases](https://github.com/CE-Programming/toolchain/releases/latest), extract the archive somewhere close to the root directory, or simply your home (~) directory. Ensure there are **no spaces** in the path itself.
+Assuming you have downloaded the proper archive from the [releases](https://github.com/CE-Programming/toolchain/releases/latest), extract the archive somewhere close to the root directory, e.g. (/opt/) or to your home (~) directory. Ensure there are **no spaces** in the path itself.
 
 Next, we have to add a few variables that tell the OS where to look for the building materials. To do this, we must edit some files.
 
-1. Export an environment variable named `CEDEV`, pointing to the CEdev folder, i.e. (`~/CEdev`)
+1. Export an environment variable `CEDEV`, linked to the CEdev folder, i.e. (`~/CEdev`)
 <br />instructions on how to do that on: **[linux](http://unix.stackexchange.com/a/117470), [mac](http://stackoverflow.com/a/7502061/378298)**
 
-2. Append and export the `PATH` environment variable with the `CEdev/bin` folder, i.e. (`~/CEdev/bin`)
+2. Append and export the `PATH` environment variable using the toolchain's `bin` folder, i.e. (`~/CEdev/bin`)
 <br />instructions on how to do that on: **[linux](http://unix.stackexchange.com/a/117470), [mac](http://stackoverflow.com/a/7502061/378298)**
 
 You are then ready to build your first program! [Click here](https://github.com/CE-Programming/toolchain/wiki/Building-your-first-program) to get started.
