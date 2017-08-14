@@ -1,4 +1,6 @@
-The graphx library provides many useful ways for working with graphics, and one of the more crucial aspects is sprite support. The C SDK includes [convpng](http://www.rafb.me/results/M7nfIg85.html), a useful tool for converting your program graphics.  The following will describe the basic requirements and usage to get you up and running.
+The graphx library provides many useful ways for working with graphics, and one of the more crucial aspects is sprite support.  
+The C SDK includes [**convpng**](https://github.com/mateoconlechuga/convpng), a useful tool for converting your program graphics.  
+The following will describe the basic requirements and usage to get you up and running.
 
 ## Steps
 
@@ -36,4 +38,3 @@ Images used in the graphx library are allowed 8 bits per pixel *(8bpp)*, which a
 Lastly, it prints the number of images converted and how closely the converted images align to the created palette.
 
 convpng has many, many modifiable options, including compression of images, changing the bit depth, and altering the transparent color index, just to name a few. You can find the documentation detailed on the [readme for convpng](https://github.com/mateoconlechuga/convpng/blob/master/readme.md).
-
