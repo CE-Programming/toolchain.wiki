@@ -1,7 +1,7 @@
 The toolchain offers the ability to debug your programs using the emulator [CEmu](https://github.com/CE-Programming/CEmu). 
 
 Simply add `#include <debug.h>` at the top of your source file, and change `NDEBUG` to `DEBUG` within the makefile in order to build debuggable programs.  
-You may need to do a clean build for the debugging features to actually take effect.
+You may need to do a clean your project first (`make clean` or `make -B`) for the debugging features to actually take effect.
 
 ## Printing to the CEmu Console
 
