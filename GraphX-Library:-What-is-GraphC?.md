@@ -1,1 +1,1 @@
-GraphC is the precursor to the updated GraphX library. It is merely included to support older complied programs, although is highly deprecated and should not be used as inclusion support for it may end at any time.
+GraphC is the precursor to the updated GraphX library. It is used older complied programs, although is highly deprecated and should not be used as support may end at any time.
