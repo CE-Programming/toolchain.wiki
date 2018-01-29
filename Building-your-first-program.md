@@ -10,7 +10,7 @@ If your toolchain is correctly configured, you should see something similar to t
 
 And that's about all there is too it! Of course, rather than using the command line, you can set up your [favorite IDE](https://www.qt.io/) to use the toolchain's custom makefile.
 
-![](http://i.imgur.com/IQGAQzo.png)
+![](https://usercontent.irccloud-cdn.com/file/ftBtP61z/image.png)
 
 The following briefly describes the folder structure and files present throughout the toolchain examples:
 
