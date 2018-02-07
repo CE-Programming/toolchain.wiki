@@ -13,3 +13,6 @@ Next, we have to add a few variables that tell the OS where to look for the buil
 <br />instructions on how to do that on: **[linux](http://unix.stackexchange.com/a/117470), [mac](http://stackoverflow.com/a/7502061/378298)**
 
 You are then ready to build your first program! [Click here](https://github.com/CE-Programming/toolchain/wiki/Building-your-first-program) to get started.
+
+
+_(Note: unless you know exactly what you're doing, if you have already defined/overridden the `CFLAGS` or `LDFLAGS` env var in your shell, you may want to unset those for `make`)_
