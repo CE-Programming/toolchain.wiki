@@ -14,7 +14,7 @@ Next, we have to add a few variables that tell the OS where to look for the buil
 
 3. An example command line may look something like this:
 
-    `export CEDEV=\~/CEdev && export PATH\=~/CEdev/bin:$PATH`
+    `export CEDEV=~/CEdev && export PATH=~/CEdev/bin:$PATH`
 
 You are then ready to build your first program! [Click here](https://github.com/CE-Programming/toolchain/wiki/Building-your-first-program) to get started.
 
