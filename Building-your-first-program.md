@@ -1,6 +1,6 @@
 Assuming everything has installed correctly, this tutorial will show you how to build your first program.
 
-From the toolchain folder, open the `examples` folder, and then find and open the folder `hello_world`
+From the toolchain installation folder on your disk, open the `examples` folder, and then locate and open the folder `hello_world`.
 
 If you haven't already, open a command window. (If you are using windows and don't know how to do this, press shift in an empty part of the file explorer and right click. You will then see an option to `Open command window here` in the context menu)
 
