@@ -19,3 +19,4 @@
    * [Detecting Presses](https://github.com/CE-Programming/toolchain/wiki/KeypadC-Library:-Detecting-presses)
 * **Information**
    * [Building the Toolchain](https://github.com/CE-Programming/toolchain/wiki/Building-the-toolchain)
+   * [Tested functions list](https://github.com/CE-Programming/toolchain/wiki/Tested-functions-list)
