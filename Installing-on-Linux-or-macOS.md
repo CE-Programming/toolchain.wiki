@@ -1,6 +1,6 @@
 Installing on linux and mac takes a little bit of work, so be sure to follow along closely.
 
-Be sure that you have [wine](https://www.winehq.org) properly installed before continuing. Google is your friend to help you get it up and running.
+Be sure that you have [wine](https://www.winehq.org) properly installed before continuing. A guide for installing on macOS is available [here](https://www.davidbaumgold.com/tutorials/wine-mac/#part-1:-install-homebrew).
 
 Assuming you have downloaded the proper archive from the [releases](https://github.com/CE-Programming/toolchain/releases/latest), extract the archive somewhere close to the root directory, e.g. (/opt/) or to your home (~) directory. Ensure there are **no spaces** in the path itself.
 
