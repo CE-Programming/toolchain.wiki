@@ -31,7 +31,7 @@ To build a release, use: `make dist`
 ## Building on Windows
 
 If you are using Windows, [MinGW](http://www.mingw.org) is required for building.
-You will just need `mingw32-base` and `mingw32-gcc-g++`
+You will just need `mingw32-base` and `mingw32-gcc-g++`. Be sure to add the `MinGW/bin` directory to your system's PATH variable once installed.
 
 To build the installer, the "large strings" build of the NSIS installer is required. You can download the build [here](https://sourceforge.net/projects/nsis/files/NSIS%203/3.03/nsis-3.03-strlen_8192.zip/download?use_mirror=cytranet&download=). Extract the zip and add the root directory to your system's PATH variable.
 
