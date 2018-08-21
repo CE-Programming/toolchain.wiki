@@ -55,4 +55,4 @@ This is configurable with `mingw32-make install PREFIX=[LOCATION]`
 
 If you wish to view a list of available makefile rules, type: `mingw32-make help`
 
-To build a release, use: `mingw32-make release'
+To build a release, use: `mingw32-make release`
