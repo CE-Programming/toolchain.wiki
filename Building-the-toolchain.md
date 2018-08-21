@@ -51,10 +51,8 @@ mingw32-make install
 
 By default, `mingw32-make install` will install into the root drive (C:\\CEdev) directory.
 
-This is configurable with `mingw32-make install PREFIX={DIFFERENT_LOCATION}`
+This is configurable with `mingw32-make install PREFIX=[LOCATION]`
 
 If you wish to view a list of available makefile rules, type: `mingw32-make help`
 
-To build a release, use: `mingw32-make dist`
-
-For releases, [NSIS](https://sourceforge.net/projects/nsis/) is required for Windows. Because of limitations of the current software; the special *Large strings* build is needed. You can find it [here](http://nsis.sourceforge.net/Special_Builds). Note also that you must configure your path variable to point to the NSIS installation directory.
+To build a release, use: `mingw32-make release'
