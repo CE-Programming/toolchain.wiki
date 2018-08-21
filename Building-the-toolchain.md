@@ -6,10 +6,10 @@ These steps are only if you wish to help with development of the toolchain.
 
 On Linux and macOS, [wine](https://www.winehq.org) is required for building.
 
-Clone the repo: (Note the `--recursive` option)
+Clone the repo: (Note the `--recurse-submodules` option)
 
 ```
-git clone --recursive https://github.com/CE-Programming/toolchain.git
+git clone --recurse-submodules https://github.com/CE-Programming/toolchain.git
 ```
 
 Then use:
@@ -35,10 +35,10 @@ You will just need `mingw32-base` and `mingw32-gcc-g++`
 
 To build the installer, the "large strings" build of the NSIS installer is required. You can download the build [here](https://sourceforge.net/projects/nsis/files/NSIS%203/3.03/nsis-3.03-strlen_8192.zip/download?use_mirror=cytranet&download=). Extract the zip and add the root directory to your system's PATH variable.
 
-Clone the repo: (Note the `--recursive` option)
+Clone the repo: (Note the `--recurse-submodules` option)
 
 ```
-git clone --recursive https://github.com/CE-Programming/toolchain.git
+git clone --recurse-submodules https://github.com/CE-Programming/toolchain.git
 ```
 
 Then use:
