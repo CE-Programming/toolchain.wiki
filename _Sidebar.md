@@ -1,6 +1,7 @@
 * [Welcome](https://github.com/CE-Programming/toolchain/wiki)
 * **Setup**
    * [Linux or macOS](https://github.com/CE-Programming/toolchain/wiki/Installing-on-Linux-or-macOS)
+   * [Windows without Admin Privilege](https://github.com/CE-Programming/toolchain/wiki/Installing-on-Windows-Without-Administrator-Privileges)
 * **Documentation**
    * [C Libraries Documentation](http://ce-programming.github.io/toolchain/files.html)
    * [Icons and Descriptions](https://github.com/CE-Programming/toolchain/wiki/Adding-an-icon-and-description)
