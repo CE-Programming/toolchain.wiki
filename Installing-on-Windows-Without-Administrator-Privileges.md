@@ -1,0 +1,1 @@
+Usually, an administrator must install the toolchain because it sets up certain paths and makes the toolchain easy to use. However, it is possible simply by downloading the `windows_CEdev.zip` file and running the `install.cmd` script. This will only install it for your user, however this should be more than sufficient.
