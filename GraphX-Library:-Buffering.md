@@ -10,7 +10,7 @@ The next part is deciding how the drawn graphics should be displayed to the user
 
 ## Method 1 (Copying/Blitting)
 
-The first method is to copy (commonly refereed to as 'blitting') whatever is in the buffer to the visible screen. The simplest way is to call:
+The first method is to copy (commonly referred to as 'blitting') whatever is in the buffer to the visible screen. The simplest way is to call:
 
 ```c
     gfx_BlitBuffer();
