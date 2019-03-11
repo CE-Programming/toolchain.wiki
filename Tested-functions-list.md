@@ -145,10 +145,10 @@
 | -------- | ------- | ----------- |
 | [`kb_Scan`](/#L14) | YES | [in 3 files](https://github.com/search?q=kb_Scan+repo%3ACE-Programming%2Ftoolchain+path%3Aexamples&type=Code)
 | [`kb_ScanGroup`](/#L15) | ✗ |
-| [`kb_AnyKey`](/#L16) | ✗ |
+| [`kb_AnyKey`](/#L16) | YES | [in 1 file](https://github.com/search?q=kb_AnyKey+repo%3ACE-Programming%2Ftoolchain+path%3Aexamples&type=Code)
 | [`kb_Reset`](/#L17) | ✗ |
 
-**Total: 1/4 tested.**
+**Total: 2/4 tested.**
 
 
 ---
