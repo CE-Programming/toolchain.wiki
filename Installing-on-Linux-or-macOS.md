@@ -12,9 +12,9 @@ Next, we have to add a few variables that tell the OS where to look for the buil
 2. Append and export the `PATH` environment variable using the toolchain's `bin` folder, i.e. (`~/CEdev/bin`)
 <br />instructions on how to do that on: **[linux](http://unix.stackexchange.com/a/117470), [mac](http://stackoverflow.com/a/7502061/378298)**
 
-3. An example command line may look something like this:
+An example command line, to put in your shell startup script for instance, may look something like this:
 
-    `export CEDEV=~/CEdev && export PATH=~/CEdev/bin:$PATH`
+    export CEDEV=~/CEdev && export PATH=~/CEdev/bin:$PATH`
 
 You are then ready to build your first program! [Click here](https://github.com/CE-Programming/toolchain/wiki/Building-your-first-program) to get started.
 
