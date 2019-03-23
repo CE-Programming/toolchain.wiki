@@ -2,7 +2,7 @@ Installing on linux and mac takes a little bit of work, so be sure to follow alo
 
 Be sure that you have [wine](https://www.winehq.org) properly installed before continuing, as some of the build tools used are only available for Windows. A guide for installing wine on macOS is available [here](https://www.davidbaumgold.com/tutorials/wine-mac/#part-1:-install-homebrew).
 
-Assuming you have downloaded the proper archive from the [releases](https://github.com/CE-Programming/toolchain/releases/latest), extract the archive somewhere close to the root directory, e.g. (/opt/) or to your home (~) directory. Ensure there are **no spaces** in the path itself.
+Assuming you have downloaded the proper archive from the [releases](https://github.com/CE-Programming/toolchain/releases/latest), extract the archive somewhere close to the root directory, preferably your home (~) directory (but it can be elsewhere, like /opt/). Ensure there are **no spaces** in the path itself.
 
 Next, we have to add a few variables that tell the OS where to look for the building materials. To do this, we must edit some files.
 
