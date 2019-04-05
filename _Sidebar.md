@@ -9,6 +9,7 @@
    * [Debugging](https://github.com/CE-Programming/toolchain/wiki/Debugging)
    * [Memory Layout](https://github.com/CE-Programming/toolchain/wiki/Memory-layout)
 * **Graphics Library**
+   * [Default Palette](https://github.com/CE-Programming/toolchain/wiki/GraphX-Library:-Default-Palette)
    * [Clipped v. Unclipped](https://github.com/CE-Programming/toolchain/wiki/GraphX-Library:-Difference-between-clipped-and-unclipped-routines)
    * [Creating Sprites](https://github.com/CE-Programming/toolchain/wiki/GraphX-Library:-Creating-sprites)
    * [Compressing Sprites](https://github.com/CE-Programming/toolchain/wiki/Sprite-Compression)
