@@ -1,4 +1,5 @@
 * [Welcome](https://github.com/CE-Programming/toolchain/wiki)
+* [FAQ](https://github.com/CE-Programming/toolchain/wiki/FAQ)
 * **Setup**
    * [Linux or macOS](https://github.com/CE-Programming/toolchain/wiki/Installing-on-Linux-or-macOS)
    * [Windows without Admin Privilege](https://github.com/CE-Programming/toolchain/wiki/Installing-on-Windows-Without-Administrator-Privileges)
