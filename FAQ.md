@@ -1,10 +1,10 @@
 #### Table of Contents  
-* [%f and %g in sprintf and dbg_printf](#ti-stupid)
+* [%f and %g in sprintf and dbg_sprintf](#ti-stupid)
 * [P3: Internal Error(0x83BAF1)](#zds-stupid)
 
 <a name="ti-stupid"/>
 
-##### %f and %g in sprintf and dbg_printf
+##### %f and %g in sprintf and dbg_sprintf
 `%f` (and others such as `%g`) are disabled due to memory constraints in the calculator. Float conversion is expensive. You can temporarily enable `%f` for your program by adding the following line in your makefile:
 
     USE_FLASH_FUNCTIONS := NO
