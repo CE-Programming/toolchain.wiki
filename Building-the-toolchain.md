@@ -20,13 +20,13 @@ make
 make install
 ```
 
-By default, `make install` will install into the home (~/CEdev) directory.
+By default, `make install` will install into the home (`~/CEdev`) directory.
 
 This is configurable with `make install PREFIX={DIFFERENT_LOCATION}`
 
 If you wish to view a list of available makefile rules, type: `make help`
 
-To build a release, use: `make dist`
+To build a release, use: `make release`
 
 ## Building on Windows
 
