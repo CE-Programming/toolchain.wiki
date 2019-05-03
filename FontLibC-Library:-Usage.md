@@ -66,7 +66,7 @@ _Nota bene:_ Consider using `gfx_CopyRectangle()` to help scroll text as that wi
 
 # Using a Font Pack
 
-While using and embedded font is easy---just call `fontlib_SetFont()` directly on the pointer to the font data---, using a font pack is a bit more involved.
+While using an embedded font is easy---just call `fontlib_SetFont()` directly on the pointer to the font data---, using a font pack is a bit more involved.
 
 **WARNING: `FontLibC` caches a pointer to the font's data when you use `SetFont()`. If you do something that causes the font's data to move, that pointer becomes invalid and `FontLibC` will start displaying garbage!** For example, if a font appvar is in RAM, any operation that creates or resizes a file may invalidate the cached pointer. Simply calling `SetFont()` again will not suffice to fix this; you must also lookup the font's location again. This also applies if a font pack is archived, and you do something that causes a garbage collection cycle.
 
