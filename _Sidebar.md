@@ -18,6 +18,9 @@
    * [Buffering Graphics](https://github.com/CE-Programming/toolchain/wiki/GraphX-Library:-Buffering)
    * [Partial Redraw](https://github.com/CE-Programming/toolchain/wiki/GraphX-Library:-Partial-Redraw)
    * [GraphC Library](https://github.com/CE-Programming/toolchain/wiki/GraphX-Library:-What-is-GraphC%3F)
+* **Font Library**
+   * [Creating Fonts](https://github.com/CE-Programming/toolchain/wiki/FontLibC-Library:-Creating-Fonts)
+   * [FontLibC Usage Notes](https://github.com/CE-Programming/toolchain/wiki/FontLibC-Library:-Usage)
 * **Keypad Library**
    * [Detecting Presses](https://github.com/CE-Programming/toolchain/wiki/KeypadC-Library:-Detecting-presses)
 * **Information**
