@@ -69,3 +69,28 @@ void main() {
 }
 ```
 
+# Making a Font Pack
+
+Font packs are an alternative to directly embedding a font in your program binary. They allow multiple related fonts to be packaged together, and `FontLibC` can select a font from the font pack given a requested size and style. The fonts in a font pack can be used by other programs, reducing the size of your program and saving valuable space on-calculator. They can also be archived, freeing up limited RAM.
+
+A font pack should contain _related_ fonts, namely different sizes and styles of a typeface. It is legal for a font pack to contain only one font. Metadata fields in a font pack, such as the description, should be **short.**
+
+Font packs are easiest to make as a separate project. Create a new folder, place your `.fnt` files in it, and then create a `makefile` with the following contents:
+```
+# Put each of your .fnt files on this next line.
+# Look at the documentation for convfont for more information on font properties
+temp.bin: font1.fnt font2.fnt font3.fnt
+	convfont -o fontpack -N "Font Name" -P "ASCII" -V "Some version or date" -A "Your Name" \
+	-D "A SHORT description of your font" \
+	-f font1.fnt -a 1 -b 1 -w bold -s sans-serif -s upright -s proportional \
+	-f font2.fnt -a 2 -b 2 -w normal -s serif -s italic \
+	-f font3.fnt -a 0 -b 3 -w light -s monospaced \
+	temp.bin
+
+# Don't forget to change font_pack_file_name on both these lines.
+# Set PACKNAME to the on-calculator appvar name you want
+font_pack_file_name.8xv: temp.bin
+	convhex -a -v -n PACKNAME temp.bin font_pack_file_name.8xv
+
+all: font_pack_file_name.8xv
+```
