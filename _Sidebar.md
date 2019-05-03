@@ -21,6 +21,7 @@
 * **Font Library**
    * [Creating Fonts](https://github.com/CE-Programming/toolchain/wiki/FontLibC-Library:-Creating-Fonts)
    * [FontLibC Usage Notes](https://github.com/CE-Programming/toolchain/wiki/FontLibC-Library:-Usage)
+   * [Using Font Packs](https://github.com/CE-Programming/toolchain/wiki/FontLibC-Library:-Font-Packs)
 * **Keypad Library**
    * [Detecting Presses](https://github.com/CE-Programming/toolchain/wiki/KeypadC-Library:-Detecting-presses)
 * **Information**
