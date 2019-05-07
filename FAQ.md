@@ -1,6 +1,7 @@
-#### Table of Contents  
+#### Table of Contents
 * [%f and %g in sprintf and dbg_sprintf](#ti-stupid)
 * [P3: Internal Error(0x83BAF1)](#zds-stupid)
+* [Linking assembly files](#commandz-stupid)
 
 <a name="ti-stupid"/>
 
@@ -45,4 +46,31 @@ You must *declare* the variables before you assign anything to them:
     normal = corrected.x < 1e-2f ? 1e-2f : corrected.x;
     size = 0.5f * focal * xres / normal;
     top = (yres + size) / 2.0f;
+```
+
+<a name="commandz-stupid"/>
+
+##### Linking assembly files
+
+Assembly files and routines can be linked into a C program provided the following conditions are met:
+
+* The file must have a `.asm` extension, and be placed at any depth in the sources directory.
+* The routine must have a prototype in the corresponding C file.
+* The assembly routine must be prefixed with an `_`, and have a corresponding `.def` entry in the assembly file.
+
+Example:
+
+Assembly file:
+
+```asm
+    .def _asm_func
+
+_asm_func:
+     ret
+```
+
+C File:
+
+```c
+void asm_func(void);
 ```
