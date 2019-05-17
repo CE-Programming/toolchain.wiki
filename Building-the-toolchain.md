@@ -1,8 +1,8 @@
-If you are contributing source to the toolchain, this page is for you!
+If you are contributing source to the toolchain, this page is for you! If you just want to **use** the toolchain, try the [releases page](https://github.com/CE-Programming/toolchain/releases/latest).
 
 ## Building on linux and macOS
 
-These steps are only if you wish to help with development of the toolchain. 
+These steps are only if you wish to help with development of the toolchain.
 
 On Linux and macOS, [wine](https://www.winehq.org) is required for building.
 
