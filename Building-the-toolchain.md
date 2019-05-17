@@ -1,4 +1,4 @@
-If you are contributing source to the toolchain, this page is for you! If you just want to **use** the toolchain, try the [releases page](https://github.com/CE-Programming/toolchain/releases/latest).
+If you are contributing source to the toolchain, this page is for you! If you just want to *use* the toolchain, try the [releases page](https://github.com/CE-Programming/toolchain/releases/latest).
 
 ## Building on linux and macOS
 
