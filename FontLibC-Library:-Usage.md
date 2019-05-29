@@ -1,6 +1,6 @@
 `FontLibC` is an extension to `GraphX` that enables using fancier fonts than `GraphX` can natively handle.
 
-You can find [a few pre-made fonts here][https://github.com/drdnar/ce-fonts/releases].
+You can find [a few pre-made fonts here](https://github.com/drdnar/ce-fonts/releases).
 
 Features:
 * Optimized text rendering
