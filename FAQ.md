@@ -22,7 +22,8 @@ This will greatly increase the size of your binary however, so it is recommended
 
 <a name="zds-stupid"/>
 
-#### P3: Internal Error(0x83BAF1)
+#### Syntax error; Identifier "var" not defined within current scope
+#### And P3: Internal Error(0x83BAF1)
 
 You cannot mix code and declarations in the C dialect being used, in this case C89. This means that examples such as the ones given below are technically incorrect:
 
