@@ -6,7 +6,7 @@
 
 <a name="ti-stupid"/>
 
-#### %f and %g in sprintf and dbg_sprintf
+### %f and %g in sprintf and dbg_sprintf
 `%f` (and others such as `%g`) are disabled due to memory constraints in the calculator. Float conversion is expensive. You can temporarily enable `%f` for your program by adding the following line in your makefile:
 
     USE_FLASH_FUNCTIONS := NO
@@ -22,7 +22,8 @@ This will greatly increase the size of your binary however, so it is recommended
 
 <a name="zds-stupid"/>
 
-#### Syntax error; Identifier "var" not defined within current scope
+### Syntax error; Identifier "var" not defined within current scope
+
 #### And P3: Internal Error(0x83BAF1)
 
 You cannot mix code and declarations in the C dialect being used, in this case C89. This means that examples such as the ones given below are technically incorrect:
@@ -52,7 +53,7 @@ You must *declare* the variables before you assign anything to them:
 
 <a name="commandz-stupid"/>
 
-#### Linking assembly files
+### Linking assembly files
 
 Assembly files and routines can be linked into a C program provided the following conditions are met:
 
