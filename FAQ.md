@@ -1,5 +1,6 @@
 ### Table of Contents
 * [%f and %g in sprintf and dbg_sprintf](#ti-stupid)
+* [Syntax error; Identifier "var" not defined within current scope](#zds-stupid)
 * [P3: Internal Error(0x83BAF1)](#zds-stupid)
 * [Linking assembly files](#commandz-stupid)
 
