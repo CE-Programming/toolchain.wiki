@@ -35,7 +35,7 @@ You cannot mix code and declarations in the C dialect being used, in this case C
     const int top = (yres + size) / 2.0f;
 ```
 
-You must *declare* the variables before you assign anything to them:
+You must *declare* the variables at the top of the scope (after and opening brace '{' character) before you assign anything to them:
 
 ```c
     const char *var;
