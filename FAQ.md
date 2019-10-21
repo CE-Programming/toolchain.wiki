@@ -1,10 +1,10 @@
 ### Table of Contents
-* [%f and %g in sprintf and dbg_sprintf](#ti-stupid)
+* [%f and %g in sprintf and dbg_sprintf](#float-conversion)
 * [Syntax error; Identifier "var" not defined within current scope](#zds-stupid)
 * [P3: Internal Error(0x83BAF1)](#zds-stupid)
 * [Linking assembly files](#commandz-stupid)
 
-<a name="ti-stupid"/>
+<a name="float-conversion"/>
 
 ### %f and %g in sprintf and dbg_sprintf
 `%f` (and others such as `%g`) are disabled due to memory constraints in the calculator. Float conversion is expensive. You can temporarily enable `%f` for your program by adding the following line in your makefile:
