@@ -26,7 +26,7 @@ This will greatly increase the size of your binary however, so it is recommended
 
 #### And P3: Internal Error(0x83BAF1)
 
-You cannot mix code and declarations in the C dialect being used, in this case C89. This means that examples such as the ones given below are technically incorrect:
+You cannot mix code and declarations due to a compiler bug. This means that examples such as the ones given below are technically incorrect:
 
 ```c
     const char *var = malloc(10);
