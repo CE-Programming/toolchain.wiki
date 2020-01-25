@@ -113,6 +113,6 @@ The `GetFontByStyle()` routines help you automatically select a font given a set
     /* Assume font_pack already points to a valid font pack. */
     /* Get a 9 or 10 pixel tall bold, serif font that isn't monospaced and isn't italic. */
     font = fontlib_GetFontByStyleRaw(font_pack, 9, 10, FONTLIB_BOLD, FONTLIB_BOLD, FONTLIB_SERIF, FONTLIB_MONOSPACED | FONTLIB_ITALIC);
-    if (!font)
+    if (font)
         fontlib_SetFont(font, 0);
 ```
