@@ -1,6 +1,6 @@
 Tilemaps are highly configurable and allow for a wide range of uses. This tutorial describes how to set one up and use them.
 
-First, navigate to the [gfx_tilemap demo](https://github.com/CE-Programming/toolchain/tree/master/examples/gfx_tilemap), which is what we will be exploring.
+First, navigate to the [gfx_tilemap demo](https://github.com/CE-Programming/toolchain/tree/master/examples/graphx/tilemap), which is what we will be exploring.
 
 ## Converting the graphics using ConvPNG
 We first need a tileset of all the tiles we will be using, which is within the gfx directory. If we open `convpng.ini`, we note the line:
