@@ -3,18 +3,18 @@ Tilemaps are highly configurable and allow for a wide range of uses. This tutori
 First, navigate to the [gfx_tilemap demo](https://github.com/CE-Programming/toolchain/tree/master/examples/graphx/tilemap), which is what we will be exploring.
 
 ## Converting the graphics using ConvPNG
-We first need a tileset of all the tiles we will be using, which is within the gfx directory. If we open `convpng.ini`, we note the line:
+We first need a tileset of all the tiles we will be using, which is within the gfx directory. If we open `convimg.yaml`, we note the line:
 
-```c
-#Tilemap           : 16,16,true
+```yaml
+tilesets: {tile-width:16, tile-height:16}
 ```
 
-This tells ConvPNG that each tile is 16 pixels wide, 16 pixels high, and the `true` value creates an array of `gfx_image_t` pointers which point to each exported tile.
+This tells convimg that each tile is 16 pixels wide, 16 pixels high.
 
-Simply run ConvPNG within the gfx directory to create the proper headers for the tilemap.
+Simply run convimg within the gfx directory to create the proper headers for the tilemap.
 
 ## The Initialization
-The next step is to initialize the tilemap structure. Using structures makes it really easy to swap elements and change tiles and maps on the fly. This is done in [this](https://github.com/CE-Programming/toolchain/blob/master/examples/gfx_tilemap/src/main.c#L41) section of code in the demo:
+The next step is to initialize the tilemap structure. Using structures makes it really easy to swap elements and change tiles and maps on the fly. This is done in [this](https://github.com/CE-Programming/toolchain/tree/master/examples/graphx/tilemap/src/main.c#L31) section of code in the demo:
 
 `tilemap.map`         Points to the actual data for the tilemap; 255 is the maximum tile index.
 
