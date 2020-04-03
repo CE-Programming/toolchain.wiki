@@ -56,3 +56,20 @@ This is configurable with `mingw32-make install PREFIX=[LOCATION]`
 If you wish to view a list of available makefile rules, type: `mingw32-make help`
 
 To build a release, use: `mingw32-make release`
+
+## Building the LLVM branch
+### Linux and macOS
+Get the ez80-clang LLVM compiler:
+[releases and building instructions are listed](https://github.com/jacobly0/llvm-project/wiki)<br>
+Make sure the compiler is in your `$PATH` variable
+
+Clone the llvm branch:<br>
+`git clone --branch llvm --recurse-submosules https://github.com/CE-Programming/toolchain.git`
+
+Build the llvm toolchain:<br>
+```
+cd toolchain
+make
+make install
+```
+This will install the toolchain into your home directory: `~/CEdev`
