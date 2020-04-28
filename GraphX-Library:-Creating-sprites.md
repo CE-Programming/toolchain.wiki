@@ -6,7 +6,7 @@ The following will describe the basic requirements and usage to get you up and r
 
 We are going to begin by taking a look at an example program to familiarize ourselves with how to run and configure convpng.
 
-First, open the [gfx_sprite example](https://github.com/CE-Programming/toolchain/tree/master/examples/gfx_sprite) within the toolchain.
+First, open the [appvar_sprites example](https://github.com/CE-Programming/toolchain/tree/master/examples/combined/appvar_sprites) within the toolchain.
 
 Now, we navigate to the `gfx` directory within the `src` directory. There are only two files we care about; **ubuntu.png**, and **convpng.ini**. **ubuntu.png** is the sprite we wish to convert; note that with the GraphX library, sprites can only be 255x255 pixels maximum; although with memory limits it is recommended you stay well below this level.
 
