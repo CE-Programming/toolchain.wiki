@@ -2,7 +2,7 @@ Sprites can tend to take up quite a bit of room depending on how large they are.
 
 #### Relevant Demo
 
-The [gfx_sprite_compress demo](https://github.com/CE-Programming/toolchain/tree/master/examples/gfx_sprite_compress)  shows how to decompress sprites into a buffer and display them. Feel free to use it as a reference in this guide.
+The [gfx_sprite_compress demo](https://github.com/CE-Programming/toolchain/tree/master/examples/graphx/sprites_compress)  shows how to decompress sprites into a buffer and display them. Feel free to use it as a reference in this guide.
 
 #### Configuring ConvPNG
 
