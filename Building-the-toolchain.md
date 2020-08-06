@@ -64,7 +64,7 @@ Get the ez80-clang LLVM compiler:
 Make sure the compiler is in your `$PATH` variable
 
 Clone the llvm branch:<br>
-`git clone --branch llvm --recurse-submosules https://github.com/CE-Programming/toolchain.git`
+`git clone --branch llvm --recurse-submodules https://github.com/CE-Programming/toolchain.git`
 
 Build the llvm toolchain:<br>
 ```
