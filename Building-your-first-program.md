@@ -24,7 +24,7 @@ The following briefly describes the folder structure and files present throughou
 
 # Files
 
-`iconc.png`: This is the 16x16 icon image that can be used in compatible shells such as [Cesium](https://github.com/MateoConLechuga/Cesium/releases)
+`icon.png`: This is the 16x16 icon image that can be used in compatible shells such as [Cesium](https://github.com/MateoConLechuga/Cesium/releases)
 
 `makefile`: This file is used by make to build your program. Inside are options for setting the program name, description, and more.
 
