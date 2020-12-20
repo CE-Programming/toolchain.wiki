@@ -1,3 +1,0 @@
-When programming on the CE, there is a limited amount of memory you are able to work with. The stack itself is roughly 4096 bytes in size, while the heap is quite a bit larger at 69090 bytes in size. This graphic breaks down the available memory of your program:
-
-![](https://raw.githubusercontent.com/CE-Programming/documentation/7c4d2311335b70c99c9e781b90259ec1505d0e2e/images/tutorials/c/ram_c_layout.png)
